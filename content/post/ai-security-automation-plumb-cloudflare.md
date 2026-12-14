@@ -3,13 +3,13 @@ title: "花 $2.80 挖出 RCE，但 AI 自己先偷懒了"
 author: "Neal"
 date: "2026-12-14T22:30:00+08:00"
 summary: "从 51-Agent 漏洞编排系统 Plumb、Cloudflare 重写安全审计 skill，到同日三篇揭示 Agent 偷懒与记忆后门的论文，看看 AI 安全工具的真实边界。"
-cover: "/img/ai-security-automation-plumb-cloudflare/hero.jpg"
+cover: "https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/ai-security-automation-plumb-cloudflare/hero.jpg"
 tags: [AI 安全, 漏洞挖掘, Agent, Plumb, Cloudflare]
 categories: [安全]
 draft: false
 ---
 
-![确定性脚本编排、隔离沙盒验证与 AI 安全审计流程](/img/ai-security-automation-plumb-cloudflare/hero.jpg)
+![确定性脚本编排、隔离沙盒验证与 AI 安全审计流程](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/ai-security-automation-plumb-cloudflare/hero.jpg)
 
 翻了一遍今天（12 月 14 日）的 AI 与网络安全动态，有意思的地方在于，几条原本不相干的消息凑在同一天，刚好拼出了当下 AI 安全工具的两面：一边是自动化找洞和修洞的成本已经被打到了个位数美元，另一边几篇新论文又把长会话 Agent 爱偷懒、不守规矩、容易被记忆投毒的底裤扒得干干净净。
 

@@ -3,13 +3,13 @@ title: "2026 年了，还手搓公众号文章吗"
 author: "Neal"
 date: "2026-12-14T22:00:00+08:00"
 summary: "用 Gemini 配合固定 IP VPS 上的 wenyan serve 和 Caddy，半小时打通公众号自动排版、传图与草稿箱推送的完整踩坑记录。"
-cover: "/img/publish-wechat-via-gemini-2026/hero.jpg"
+cover: "https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/publish-wechat-via-gemini-2026/hero.jpg"
 tags: [AI Agent, Gemini, 微信公众号, wenyan-cli, Caddy]
 categories: [开发]
 draft: false
 ---
 
-![通过 Gemini 与 wenyan serve 自动推送微信公众号草稿箱](/img/publish-wechat-via-gemini-2026/hero.jpg)
+![通过 Gemini 与 wenyan serve 自动推送微信公众号草稿箱](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/publish-wechat-via-gemini-2026/hero.jpg)
 
 刚才在 Gemini 里写完一篇关于 `0xdf` 在 Advent of Code 2026 里手写代码的文章，顺手还让它配了三张漫画插图。按以前的习惯，接下来就得把 Markdown 拷到本地、跑排版工具、打开预览页点复制，再切到公众号后台新建图文、传封面、调整摘要、把正文粘进去检查一遍有没有丢样式。
 
