@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: deploy-hugo-site
-  cancel-in-progress: true
+  group: deploy-hugo-site-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
@@ -41,9 +41,11 @@ jobs:
         run: hugo --minify --cleanDestinationDir -t hugo-nuo
 
       - name: Disable Jekyll processing
+        if: github.event_name != 'pull_request'
         run: touch public/.nojekyll
 
       - name: Deploy to pages repository
+        if: github.event_name != 'pull_request'
         uses: peaceiris/actions-gh-pages@v4
         with:
           personal_token: ${{ secrets.GH_PAGES_TOKEN }}
