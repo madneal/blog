@@ -1,8 +1,8 @@
 ---
-title: "Node.js 26 的 JSON.parse 爆出 RCE"
+title: "一个 JSON.parse 就能打崩 Node.js 26"
 author: "Neal"
 date: 2026-12-18T12:45:00+09:00
-summary: "Node.js 26 内置的 V8 14.6 在解析深层嵌套异常 JSON 时会触发内存破坏（CVE-2026-143945），try/catch 拦不住，可致崩溃甚至 RCE，需尽快升级至 26.15.1。"
+summary: "Node.js 26 内置的 V8 14.6 解析深层嵌套异常 JSON 会触发内存破坏（CVE-2026-143945），try/catch 拦不住。现有 RCE 利用条件较苛刻，挂了 nginx 就跑不通，但 DoS 零门槛，26.x 用户仍建议尽快升至 26.15.1。"
 cover: "https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/nodejs-26-json-parse-rce/hero.jpg"
 tags:
   - Node.js
@@ -20,7 +20,13 @@ Node.js 官方在 12 月 17 日打破了“周四周五及节前不发安全公�
 
 ![Node.js 26 JSON.parse 漏洞机制与影响边界](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/nodejs-26-json-parse-rce/flow.jpg)
 
-Node.js 安全团队已经在一个跑着极简 HTTP 应用的官方 `26.15.0` 二进制上复现了 RCE。不过从目前披露的利用样本来看，打通 RCE 需要同时满足几个条件：接口会把解析后的 JSON 原样或包装后吐回响应里（让攻击者控制响应体大小）、针对精确的 Node.js 二进制版本适配，而且请求直连 Node.js。官方测试里只要前面挂了一层 `nginx` 反向代理，这份 RCE 利用就没跑通。但挂了 `nginx` 照样能被未认证请求直接打崩进程（DoS），官方也明确提示这只是当前报告样本的限制，不排除存在其他利用路径。
+虽说官方在一个极简 HTTP 应用的 `26.15.0` 二进制上复现了 RCE，但目前披露的这套利用链门槛并不低，必须同时满足三个条件：
+
+1. 请求直连 Node.js，前面不能有 HTTP 反向代理（官方实测挂一层 `nginx` 这套 RCE 就失效了）；
+2. 接口会把解析后的 JSON 原样或包装后吐回响应体，让攻击者控制响应大小来配合内存布局；
+3. 强绑定精确的 Node.js 二进制构建，换一个编译版本或环境就得重新适配。
+
+线上服务前面通常都挂着网关或反向代理，直接被通用 payload 扫全网 RCE 的概率并不高。不过哪怕前面有 `nginx`、接口也不回显，只要有未认证接口在收 JSON，把进程打崩做 DoS 依然几乎没门槛；官方也提醒这三条只是当前 PoC 的限制，底层毕竟是内存破坏，不排除后续出现更通用的利用方式。
 
 受影响的范围集中在 `Node.js 26.x`（直到 `26.15.0`）以及 `27.0.0-alpha.0.3.0` 及之前的 alpha 构建。还在跑 `Node.js 22` 和 `24` LTS 的机器不受影响，它们带的 V8 版本更旧，里面没有这段有问题的代码。这个漏洞是研究者 Tyler Nighswander 借助 Claude 和 Anthropic Research 联合报给官方的，上游 V8 已经通过 commit `c00d450dc609` 修掉，Node.js 在 PR `#68338` 里做了回迁。
 
