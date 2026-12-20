@@ -7,6 +7,8 @@ tags: [安全, Web安全, Cookie, 前端]
 categories: [安全]
 date: "2021-02-17"
 lastmod: "2026-08-08"
+aliases:
+  - "/samesite/"
 ---
 
 

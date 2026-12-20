@@ -7,6 +7,8 @@ tags: [工具, 安全, 开发, 效率]
 categories: [工具]
 date: "2018-01-01"
 lastmod: "2026-08-08"
+aliases:
+  - "/checklist/"
 ---
 
 
