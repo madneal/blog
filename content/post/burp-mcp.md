@@ -6,6 +6,8 @@ tags: [安全, Burp, AI, 工具]
 categories: [安全]
 date: "2026-01-01"
 lastmod: "2026-08-08"
+aliases:
+  - "/burp-mcp/"
 ---
 
 
