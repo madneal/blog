@@ -101,7 +101,8 @@
 <meta http-equiv="Cache-Control" content="no-transform">
 
 <!-- SEO Prefs -->
-<meta name="robots" content="index,follow">
+{{- $isNoindex := or (eq .Kind "taxonomy") (eq .Kind "term") (eq .Kind "404") .Params.noindex -}}
+<meta name="robots" content="{{ if $isNoindex }}noindex,follow{{ else }}index,follow{{ end }}">
 <meta name="referrer" content="origin-when-cross-origin">
 {{ with .Site.Params.googlesiteverification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
 {{ with .Site.Params.msvalidate }}<meta name="msvalidate.01" content="{{ . }}">{{ end }}

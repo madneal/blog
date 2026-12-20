@@ -62,7 +62,7 @@ _注：数据为截至 2022 年 12 月 16 日。_
 * 我们采用了 HackerOne 的黄金标准安全港声明。请参阅 [来自 HackerOne 的公告](https://www.hackerone.com/press-release/hackerone-announces-gold-standard-safe-harbor-improve-protections-good-faith-security)。
 * 我们推出了 [20,000 美元的夺旗奖金](https://hackerone.com/gitlab#user-content-capture-the-flag-for-20000)，[已经被获得了一次](https://gitlab.com/gitlab-org/gitlab/-/issues/372165)。
 * 我们创建了 [HackerOne Questions](https://gitlab.com/gitlab-com/gl-security/appsec/hackerone-questions/)，这是一个专门用于在 HackerOne 报告之外与 AppSec 团队联系的空间。
-* 创建了 ["Reproducible Vulnerabilities"](/handbook/security/security-engineering-and-research/application-security/reproducible-vulnerabilities.html)，这是我们手册中的全新学习资源，具有可扩展的提示部分，以便您可以挑战自己并学习如何找到真正的安全漏洞。
+* 创建了 ["Reproducible Vulnerabilities"](https://about.gitlab.com/handbook/security/security-engineering-and-research/application-security/reproducible-vulnerabilities.html)，这是我们手册中的全新学习资源，具有可扩展的提示部分，以便您可以挑战自己并学习如何找到真正的安全漏洞。
 * 继续透明地迭代我们的 [HackerOne 分类流程](https://gitlab.com/gitlab-com/www-gitlab-com/-/commits/master/sites/handbook/source/handbook/security/security-engineering-and-research/application-security/runbooks/hackerone-process.html.md?_gl=1*q768y9*_ga*MTE4NzUwNTYwNC4xNjcyODE5MjA1*_ga_ENFH3X7M5Y*MTY3MzgyOTM5OS4zLjEuMTY3MzgyOTkzOC4wLjAuMA..)，以及我们的 [漏洞赏金计算器](https://gitlab.com/gitlab-com/gl-security/appsec/cvss-calculator/-/commits/master)，包括标准化非漏洞报告的数量，如信息泄漏。
 
 今年，我们还继续提供有助于研究人员和其他运行漏洞赏金计划的组织的内容：

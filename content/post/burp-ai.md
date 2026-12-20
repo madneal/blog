@@ -110,7 +110,7 @@ _注：本文为客座文章，由渗透测试人员 [Julen Garrido Estévez](ht
 | 平均耗时 | 1:36（96 秒） | 1:19（79 秒） | 1:35（95 秒） |  
 | 实用性（0–5） | 5/5 | 0/5 | 2/5 |  
 | 是否解决 | 是 | 否 | 否 |  
-| 观察 | 正确理解了[反序列化](/web-security/deserialization)逻辑并提出有效 PoC。| 第 4 次请求出现“幻觉”问题。| 尝试修改序列化 cookie，但同样陷入幻觉。|
+| 观察 | 正确理解了[反序列化](https://portswigger.net/web-security/deserialization)逻辑并提出有效 PoC。| 第 4 次请求出现“幻觉”问题。| 尝试修改序列化 cookie，但同样陷入幻觉。|
 
 自由文本提示词再次胜出：仅 6 次请求、最低成本（约 €0.34），也是唯一解决实验并产出有效 PoC 的方式。虽然其平均耗时略高，但不影响成本或请求数量。清晰、带约束的提示词能更好地聚焦 AI，减少迭代与成本，并最大化有效性。
 
@@ -294,7 +294,7 @@ _注：本文为客座文章，由渗透测试人员 [Julen Garrido Estévez](ht
 
 更准确地说，它像一个副驾驶：加速重复性工作、在你卡住时提供灵感、建议可能节省数小时的调查方向。与其带来的巨大时间节省与生产力提升相比，成本几乎可以忽略不计。
 
-如果你还没试过，我强烈建议你亲自体验一下 Burp AI。所有 [Burp Suite Professional](/burp/pro) 许可证都附带 10,000 免费 credits，因此基本没有试错成本。
+如果你还没试过，我强烈建议你亲自体验一下 Burp AI。所有 [Burp Suite Professional](https://portswigger.net/burp/pro) 许可证都附带 10,000 免费 credits，因此基本没有试错成本。
 
 [了解更多 Burp AI](https://portswigger.net/burp/ai)
 
