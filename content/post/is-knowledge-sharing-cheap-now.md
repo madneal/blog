@@ -11,7 +11,7 @@ draft: false
 
 ![从全栈工程师到全天许愿师](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/is-knowledge-sharing-cheap-now/hero.jpg)
 
-毕业快十年了。从 2015 年开始写博客，最早在 [CSDN](https://blog.csdn.net/neal1991?type=blog)，后来搬到 [SegmentFault](https://segmentfault.com/u/neal/articles)，也在[博客园](https://www.cnblogs.com/madneal/)、[掘金](https://juejin.cn/user/289926798387224)和 FreeBuf 发过不少，再后来折腾自建博客 [madneal.com](https://madneal.com)、开微信公众号。拉了一下自建博客这十二年的发文热力图，一共 210 篇（早年部分老文迁了进来，但 CSDN、SegmentFault、博客园、掘金、FreeBuf 以及公众号上还有些没迁全的没算在内），2023 到 2025 年明显掉到了谷底，2024 年一整年只写了 3 篇——有了 AI 之后，写文章的灵感越来越少，越来越懒，越来越忙。断断续续写了这么多年，最近越来越觉得，知识传播好像变得太廉价了。
+从 2015 年开始写博客，最早在 [CSDN](https://blog.csdn.net/neal1991?type=blog)，后来搬到 [SegmentFault](https://segmentfault.com/u/neal/articles)，也在[博客园](https://www.cnblogs.com/madneal/)、[掘金](https://juejin.cn/user/289926798387224)和 FreeBuf 发过不少，再后来折腾自建博客 [madneal.com](https://madneal.com)、开微信公众号。拉了一下自建博客这十二年的发文热力图，一共 210 篇（早年部分老文迁了进来，但 CSDN、SegmentFault、博客园、掘金、FreeBuf 以及公众号上还有些没迁全的没算在内），2023 到 2025 年明显掉到了谷底，2024 年一整年只写了 3 篇——有了 AI 之后，写文章的灵感越来越少，越来越懒，越来越忙。断断续续写了这么多年，最近越来越觉得，知识传播好像变得太廉价了。
 
 ![madneal.com 博客发文热力图（2015–2026）](https://cdn.jsdelivr.net/gh/madneal/blog-image@main/images/is-knowledge-sharing-cheap-now/blog-heatmap-2015-2026.png)
 
